@@ -1,4 +1,6 @@
-**configurations.getConfiguration(parameter1, parameter2)**
+	theMovieDb.configurations
+## Methods
+**getConfiguration(parameter1, parameter2)**
 
 The getConfiguration method allows you to get the system wide configuration information, it accept two parameters that must be functions and will be used as callbacks for the request.
 
