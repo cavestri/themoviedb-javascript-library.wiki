@@ -35,6 +35,17 @@ The last configuration parameter is the timeout, currently is set to 5000 millis
 API Methods
 =======
 
+
+In the examples for each method i'm using two callbacks functions (one for success and one for error responses) that you could define like:
+
+	function successCB(data) {
+		console.log("Success callback: " + data);
+	};
+            
+	function errorCB(data) {
+            	console.log("Error callback: " + data);
+        };
+
 - [Configuration](https://github.com/cavestri/themoviedb-javascript-library/wiki/Configuration)
 - [Account](https://github.com/cavestri/themoviedb-javascript-library/wiki/Account)
 - [Authentication](https://github.com/cavestri/themoviedb-javascript-library/wiki/Authentication)
