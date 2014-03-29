@@ -33,7 +33,7 @@ The last configuration parameter is the timeout, currently is set to 5000 millis
 	theMovieDB.common.timeout = 2000
 
 API Methods
-=======
+===========
 
 
 In the examples for each method i'm using two callbacks functions (one for success and one for error responses) that you could define like:
@@ -71,3 +71,13 @@ The libray matches one a one with the API described in http://docs.themoviedb.ap
 - [TV](https://github.com/cavestri/themoviedb-javascript-library/wiki/TV)
 - [TV Seasons](https://github.com/cavestri/themoviedb-javascript-library/wiki/TV Seasons)
 - [TV Episodes](https://github.com/cavestri/themoviedb-javascript-library/wiki/TV Episodes)
+
+Status Code
+===========
+
+Check the possible returned status codes [here](https://www.themoviedb.org/documentation/api/status-codes).
+
+API Reference
+=============
+
+Check the API latest news [here](https://www.themoviedb.org/documentation/api).
