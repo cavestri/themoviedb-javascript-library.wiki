@@ -46,6 +46,8 @@ In the examples for each method i'm using two callbacks functions (one for succe
             	console.log("Error callback: " + data);
         };
 
+The libray matches one a one with the API described in http://docs.themoviedb.apiary.io if you find any error please submit an [Add bug](https://github.com/cavestri/themoviedb-javascript-library/issues).
+
 - [Configuration](https://github.com/cavestri/themoviedb-javascript-library/wiki/Configuration)
 - [Account](https://github.com/cavestri/themoviedb-javascript-library/wiki/Account)
 - [Authentication](https://github.com/cavestri/themoviedb-javascript-library/wiki/Authentication)
