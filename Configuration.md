@@ -2,21 +2,9 @@
 ## Methods
 **getConfiguration(parameter1, parameter2)**
 
-The **getConfiguration** method allows you to get the system wide configuration information, it accept two parameters that must be functions and will be used as callbacks for the request.
+This method allows you to get the system wide configuration information, it accepts two parameters that must be functions and will be used as callbacks for the request.
 
-**Example:**
-
-Define two callbacks, one for success and another for error:
-
-	function successCB(data) {
-		console.log("Success callback: " + data);
-	};
-            
-	function errorCB(data) {
-    	console.log("Error callback: " + data);
-    };
-
-Call the method to get the current configuration details:
+Call the method:
 
 	theMovieDb.configurations.getConfiguration(successCB, errorCB)
 
