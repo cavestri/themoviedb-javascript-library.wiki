@@ -3,25 +3,15 @@
 
 **getMovieChanges(options, parameter1, parameter2)**
 
-The **getMovieChanges** method allows you to get a list of movie that have been edited, it accepts three parameters, the first one must be an object that could be empty or have the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
-
 **Allowed options:**
 
 **page:** Minimum 1, maximum 1000.
+
 **start_date:** YYYY-MM-DD
+
 **end_date:** YYYY-MM-DD
 
-**Example:**
-
-Define two callbacks, one for success and another for error:
-
-	function successCB(data) {
-		console.log(data);
-	};
-            
-	function errorCB(data) {
-		console.log(data);
-    };
+The **getMovieChanges** method allows you to get a list of movie that have been edited, it accepts three parameters, the first one must be an object that could be empty or have the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
 Call the method:
 
@@ -45,25 +35,15 @@ If all goes fine, the request will end calling the success callback and will ret
 
 **getPersonChanges(options, parameter1, parameter2)**
 
-The **getPersonChanges** method allows you to get a list of personas that have been edited, it accepts three parameters, the first one must be an object that could be empty or have the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
-
 **Allowed options:**
 
 **page:** Minimum 1, maximum 1000.
+
 **start_date:** YYYY-MM-DD
+
 **end_date:** YYYY-MM-DD
 
-**Example:**
-
-Define two callbacks, one for success and another for error:
-
-	function successCB(data) {
-		console.log(data);
-	};
-            
-	function errorCB(data) {
-		console.log(data);
-    };
+The **getPersonChanges** method allows you to get a list of personas that have been edited, it accepts three parameters, the first one must be an object that could be empty or have the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
 Call the method:
 
