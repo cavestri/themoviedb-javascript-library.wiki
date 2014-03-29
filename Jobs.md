@@ -1,6 +1,3 @@
-	theMovieDb.jobs
-## Methods
-
 **getList(options, parameter1, parameter2)**
 
 This method allows you to get a list of valid jobs, it accepts two parameters that must be functions and will be used as callbacks for the request.
