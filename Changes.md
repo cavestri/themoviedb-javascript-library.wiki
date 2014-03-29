@@ -1,6 +1,3 @@
-	theMovieDb.changes
-## Methods
-
 **getMovieChanges(options, parameter1, parameter2)**
 
 
