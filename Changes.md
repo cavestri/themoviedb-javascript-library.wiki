@@ -4,7 +4,7 @@
 **getMovieChanges(options, parameter1, parameter2)**
 
 
-The **getMovieChanges** method allows you to get a list of movie that have been edited, it accepts three parameters, the first one must be an object that could be empty or have the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get a list of movie that have been edited, it accepts three parameters, the first one must be an object that could be empty or have the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
 The allowed options are: page (Minimum 1, maximum 1000), start_date (YYYY-MM-DD) and end_date (YYYY-MM-DD)
 
@@ -31,7 +31,7 @@ If all goes fine, the request will end calling the success callback and will ret
 
 **getPersonChanges(options, parameter1, parameter2)**
 
-The **getPersonChanges** method allows you to get a list of personas that have been edited, it accepts three parameters, the first one must be an object that could be empty or have the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get a list of personas that have been edited, it accepts three parameters, the first one must be an object that could be empty or have the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
 The allowed options are: page (Minimum 1, maximum 1000), start_date (YYYY-MM-DD) and end_date (YYYY-MM-DD)
 
