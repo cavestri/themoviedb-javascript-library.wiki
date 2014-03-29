@@ -5,7 +5,7 @@
 
 This method allows you to get the detailed information about a particular credit record, it accepts three parameters, the first one must be an object that must have a collection id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-The allowed options are: id (collection id - required) and language (ISO 639-1 code)
+See the allowed options [here](http://docs.themoviedb.apiary.io/#credits).
 
 Call the method:
 
