@@ -20,3 +20,23 @@ See the allowed options [here](http://docs.themoviedb.apiary.io/#lists).
 Call the method:
 
 	theMovieDb.lists.getStatusById({"id":"509ec17b19c2950a0600050d", "movie_id":76203 }, successCB, errorCB)
+
+**addList(options, body, parameter1, parameter2)**
+
+//TODO
+
+**addItem(options, body, parameter1, parameter2)**
+
+//TODO
+
+**removeItem(options, body, parameter1, parameter2)**
+
+//TODO
+
+**clearList(options, parameter1, parameter2)**
+
+//TODO
+
+**removeList(options, body, parameter1, parameter2)**
+
+//TODO
