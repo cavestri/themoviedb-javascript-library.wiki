@@ -152,10 +152,13 @@ Call the method:
 	theMovieDb.movies.getTopRated({}, successCB, errorCB)
 
 **getStatus(options, parameter1, parameter2)**
+
 //TODO
 
 **rate(options, body, parameter1, parameter2)**
+
 //TODO
 
 **rateGuest(options, body, parameter1, parameter2)**
+
 //TODO
