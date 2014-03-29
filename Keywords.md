@@ -1,6 +1,3 @@
-	theMovieDb.keywords
-## Methods
-
 **getById(options, parameter1, parameter2)**
 
 This method allows you to get the basic information for a specific keyword id, it accepts three parameters, the first one must be an object that must have a keyword id, the others two parameters must be functions and will be used as callbacks for the request.
