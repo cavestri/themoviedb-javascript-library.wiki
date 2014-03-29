@@ -1,6 +1,3 @@
-	theMovieDb.movies
-## Methods
-
 **getById(options, parameter1, parameter2)**
 
 This method allows you to get the basic movie information for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
