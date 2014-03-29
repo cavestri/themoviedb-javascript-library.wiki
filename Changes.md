@@ -3,7 +3,7 @@
 
 **getMovieChanges(options, parameter1, parameter2)**
 
-**Allowed options:**
+**Options:**
 
 **page:** Minimum 1, maximum 1000.
 
@@ -33,9 +33,10 @@ If all goes fine, the request will end calling the success callback and will ret
 		"total_results" : 1121
 	}
 
+
 **getPersonChanges(options, parameter1, parameter2)**
 
-**Allowed options:**
+**Options:**
 
 **page:** Minimum 1, maximum 1000.
 
