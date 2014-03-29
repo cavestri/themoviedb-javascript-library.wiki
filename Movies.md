@@ -100,3 +100,62 @@ See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
 Call the method:
 
 	theMovieDb.movies.getChanges({"id":76203 }, successCB, errorCB)
+
+**getLatest(options, parameter1, parameter2)**
+
+This method allows you to get the latest movie added, it accepts two parameters that must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+
+Call the method:
+
+	theMovieDb.movies.getLatest(successCB, errorCB)
+
+**getUpcoming(options, parameter1, parameter2)**
+
+This method allows you to get the list of upcoming movies (this list refreshes every day), it accepts three parameters, the first one must be an object that can be empty or can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+
+Call the method:
+
+	theMovieDb.movies.getUpcoming({}, successCB, errorCB)
+
+**getNowPlaying(options, parameter1, parameter2)**
+
+This method allows you to get the list of movies playing in theatres (this list refreshes every day), it accepts three parameters, the first one must be an object that can be empty or can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+
+Call the method:
+
+	theMovieDb.movies.getNowPlaying({}, successCB, errorCB)
+
+**getPopular(options, parameter1, parameter2)**
+
+This method allows you to get the list of popular movies on The Movie Database (this list refreshes every day), it accepts three parameters, the first one must be an object that can be empty or can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+
+Call the method:
+
+	theMovieDb.movies.getPopular({}, successCB, errorCB)
+
+**getTopRated(options, parameter1, parameter2)**
+
+This method allows you to get the list of top rated movies, by default, this list will only include movies that have 10 or more votes (this list refreshes every day), it accepts three parameters, the first one must be an object that can be empty or can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+
+Call the method:
+
+	theMovieDb.movies.getTopRated({}, successCB, errorCB)
+
+**getStatus(options, parameter1, parameter2)**
+//TODO
+
+**rate(options, body, parameter1, parameter2)**
+//TODO
+
+**rateGuest(options, body, parameter1, parameter2)**
+//TODO
