@@ -20,7 +20,13 @@ Call the method:
 
 **addList(options, body, parameter1, parameter2)**
 
-//TODO
+This method allows you to create a new list, it accepts three parameters, the first one must be an object that must have a session_id, a name, a description and could have a language field (ISO 639-1 code), the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#lists).
+
+Call the method:
+
+	theMovieDb.lists.addList({"session_id": <session_id>, "name": "My List", "description": "My description"} , successCB, errorCB)
 
 **addItem(options, body, parameter1, parameter2)**
 
