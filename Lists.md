@@ -30,7 +30,13 @@ Call the method:
 
 **addItem(options, body, parameter1, parameter2)**
 
-//TODO
+This method allows you to add an item to a  list, it accepts three parameters, the first one must be an object that must have a session_id, a list id, and a movie id, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#lists).
+
+Call the method:
+
+	theMovieDb.lists.addItem({"session_id": <session-id>, "id": <list-id>, "media_id": <movie-id>}, successCB, errorCB)
 
 **removeItem(options, body, parameter1, parameter2)**
 
