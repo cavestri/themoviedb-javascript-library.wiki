@@ -30,7 +30,7 @@ Call the method:
 
 **addItem(options, body, parameter1, parameter2)**
 
-This method allows you to add an item to a  list, it accepts three parameters, the first one must be an object that must have a session_id, a list id, and a movie id, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to add an item to a list, it accepts three parameters, the first one must be an object that must have a session_id, a list id, and a movie id, the others two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](http://docs.themoviedb.apiary.io/#lists).
 
@@ -40,12 +40,30 @@ Call the method:
 
 **removeItem(options, body, parameter1, parameter2)**
 
-//TODO
+This method allows you to remove an item from a list, it accepts three parameters, the first one must be an object that must have a session_id, a list id, and a movie id, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#lists).
+
+Call the method:
+
+	theMovieDb.lists.removeItem({"session_id": <session-id>, "id": <list-id>, "media_id": <movie-id>}, successCB, errorCB)
 
 **clearList(options, parameter1, parameter2)**
 
-//TODO
+This method allows you to clear all the items from a list, it accepts three parameters, the first one must be an object that must have a confirm key with a falue of true or false, a session id and a list id, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#lists).
+
+Call the method:
+
+	theMovieDb.lists.clearList({"session_id": <session-id>, "id": <list-id>, "confirm": true}, successCB, errorCB)
 
 **removeList(options, body, parameter1, parameter2)**
 
-//TODO
+This method allows you to remove a list, it accepts three parameters, the first one must be an object that must have a session id and a list id, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#lists).
+
+Call the method:
+
+	theMovieDb.lists.removeList({"session_id": <session-id>, "id": <list-id>}, successCB, errorCB)
