@@ -150,12 +150,30 @@ Call the method:
 
 **getStatus(options, parameter1, parameter2)**
 
-//TODO
+This method allows you to get the status of whether or not the movie has been rated or added to their favourite or watch lists, it accepts three parameters, the first one must be an object that must have a movie id and a session_id, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+
+Call the method:
+
+	theMovieDb.movies.getStatus({"session_id": <session_id>, "id": 76203}, successCB, errorCB)
 
 **rate(options, body, parameter1, parameter2)**
 
-//TODO
+This method allows you to rate a movie, it accepts three parameters, the first one must be an object that must have a movie id, a rate value and a session_id, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+
+Call the method:
+
+	theMovieDb.movies.rate({"session_id": <session_id>, "id": <movie_id>}, 8, successCB, errorCB)
 
 **rateGuest(options, body, parameter1, parameter2)**
 
-//TODO
+This method allows you to rate a movie as guest, it accepts three parameters, the first one must be an object that must have a movie id, a guest_session_id and rate value, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+
+Call the method:
+
+	theMovieDb.movies.rate({"guest_session_id": <guest_session_id>, "id": <movie_id>}, 8, successCB, errorCB)
