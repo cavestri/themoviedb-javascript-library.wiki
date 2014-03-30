@@ -67,3 +67,23 @@ See the allowed options [here](http://docs.themoviedb.apiary.io/#people).
 Call the method:
 
 	theMovieDb.people.getChanges({"id":287}, successCB, errorCB)
+
+**getPopular(options, parameter1, parameter2)**
+
+This method allows you to get the list of popular people on The Movie Database (this list refreshes every day), it accepts three parameters, the first one must be an object that must have a person id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#people).
+
+Call the method:
+
+	theMovieDb.people.getPopular({"id":287}, successCB, errorCB)
+
+**getLatest(options, parameter1, parameter2)**
+
+This method allows you to get the latest person id, it accepts three parameters, the first one must be an object that must have a person id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#people).
+
+Call the method:
+
+	theMovieDb.people.getLatest({"id":287}, successCB, errorCB)
