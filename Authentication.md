@@ -1,3 +1,5 @@
+Please take a look to the [session management site](https://www.themoviedb.org/documentation/api/sessions) before use any of this methods.
+
 **generateToken(parameter1, parameter2)**
 
 This method allows you to generate a valid request token for user based authentication (A request token is required in order to request a session id), it accepts two parametersthat must be functions and will be used as callbacks for the request.
