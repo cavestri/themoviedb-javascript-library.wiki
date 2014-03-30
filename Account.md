@@ -48,3 +48,22 @@ Call the method:
 
 	theMovieDb.account.getWatchlist({"id":<user_id>, "session_id": <session_id>}, successCB, errorCB)
 
+**addFavorite(options, parameter1, parameter2)**
+
+This method allows you to add or remove a movie to an accounts favorite list, it accepts three parameters, the first one must be an object that must have a session_id, a userd id, a movie_id and if is favorite or not, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#account).
+
+Call the method:
+
+	theMovieDb.account.addFavorite({"id":<user_id>, "session_id": <session_id>, "movie_id": 76203, "favorite": true}, successCB, errorCB)
+
+**addMovieToWatchlist(options, parameter1, parameter2)**
+
+This method allows you to add or remove a movie to an accounts watch list, it accepts three parameters, the first one must be an object that must have a session_id, a userd id, a movie_id and if should be added to  the movie watchlist or not, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#account).
+
+Call the method:
+
+	theMovieDb.account.addMovieToWatchlist({"id":<user_id>, "session_id": <session_id>, "movie_id": 76203, "movie_watchlist": true}, successCB, errorCB)
