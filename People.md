@@ -70,7 +70,7 @@ Call the method:
 
 **getPopular(options, parameter1, parameter2)**
 
-This method allows you to get the list of popular people on The Movie Database (this list refreshes every day), it accepts three parameters, the first one must be an object that must have a person id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the list of popular people on The Movie Database (this list refreshes every day), it accepts three parameters, the first one must be an object that can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](http://docs.themoviedb.apiary.io/#people).
 
@@ -80,7 +80,7 @@ Call the method:
 
 **getLatest(options, parameter1, parameter2)**
 
-This method allows you to get the latest person id, it accepts three parameters, the first one must be an object that must have a person id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the latest person id, it accepts two parameters that must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](http://docs.themoviedb.apiary.io/#people).
 
