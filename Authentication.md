@@ -31,3 +31,11 @@ This method allows you to generate a guest session id, it accepts two parameters
 Call the method:
 
 	theMovieDb.authentication.generateGuestSession(successCB, errorCB)
+
+**askPermissions(options)**
+
+This method will open a popup where the user will be asked to allow your app to use its account. The options parameter must be an object with the keys token and redirect_to.
+
+Call the method:
+
+	theMovieDb.authentication.askPermissions({"token": <token>, "redirect_to": <uri>})
