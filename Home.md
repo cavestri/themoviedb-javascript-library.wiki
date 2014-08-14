@@ -30,7 +30,7 @@ and
 
 The last configuration parameter is the timeout, currently is set to 5000 milliseconds (5 seconds) but you can change it:
 
-	theMovieDB.common.timeout = 2000
+	theMovieDb.common.timeout = 2000
 
 API Methods
 ===========
