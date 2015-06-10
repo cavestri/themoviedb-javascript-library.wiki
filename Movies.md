@@ -16,6 +16,16 @@ See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
 
 Call the method:
 
+	theMovieDb.movies.getAlternativeTitles({"id":76203 }, successCB, errorCB)
+
+**getImages(options, parameter1, parameter2)**
+
+This method allows you to get the images for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+
+Call the method:
+
 	theMovieDb.movies.getImages({"id":76203 }, successCB, errorCB)
 
 **getKeywords(options, parameter1, parameter2)**
@@ -48,15 +58,25 @@ Call the method:
 
 	theMovieDb.movies.getTrailers({"id":76203}, successCB, errorCB)
 
-**getTranslations(options, parameter1, parameter2)**
+**getTrailers(options, parameter1, parameter2)**
 
-This method allows you to get the translations of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the trailers of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
 
 Call the method:
 
-	theMovieDb.movies.getTranslations({"id":76203 }, successCB, errorCB)
+	theMovieDb.movies.getTrailers({"id":76203}, successCB, errorCB)
+
+**getCredits(options, parameter1, parameter2)**
+
+This method allows you to get the credits (casts and crew) of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+
+Call the method:
+
+	theMovieDb.movies.getCredits({"id":76203 }, successCB, errorCB)
 
 **getSimilarMovies(options, parameter1, parameter2)**
 
