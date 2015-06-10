@@ -58,16 +58,6 @@ Call the method:
 
 	theMovieDb.movies.getTrailers({"id":76203}, successCB, errorCB)
 
-**getTrailers(options, parameter1, parameter2)**
-
-This method allows you to get the trailers of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
-
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
-
-Call the method:
-
-	theMovieDb.movies.getTrailers({"id":76203}, successCB, errorCB)
-
 **getCredits(options, parameter1, parameter2)**
 
 This method allows you to get the credits (casts and crew) of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
