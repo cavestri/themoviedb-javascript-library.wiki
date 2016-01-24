@@ -46,7 +46,7 @@ See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
 
 Call the method:
 
-	theMovieDb.credits.getReleases({"id": 76203}, successCB, errorCB)
+	theMovieDb.movies.getReleases({"id": 76203}, successCB, errorCB)
 
 **getTrailers(options, parameter1, parameter2)**
 
