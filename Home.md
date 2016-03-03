@@ -1,6 +1,6 @@
 Hello, this is the main page of the **wiki**, here you will find some examples about the use of the javascript library.
 
-Before start you will need a **valid api key** to interact with the **RESTful API** of [themoviebd.org](http://www.themoviedb.org/documentation/api "themoviedb.org RESTful API"), please go to their website and ask for one.
+Before start you will need a **valid api key** to interact with the **RESTful API** of [themoviedb.org](http://www.themoviedb.org/documentation/api "themoviedb.org RESTful API"), please go to their website and ask for one.
 
 Once you have the api key, you can start using the library, below you will find all the available methods including the description and usage example of each of them.
 
