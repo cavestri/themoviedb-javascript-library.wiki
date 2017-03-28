@@ -46,7 +46,7 @@ In the examples for each method i'm using two callbacks functions (one for succe
             	console.log("Error callback: " + data);
         };
 
-The libray matches one a one with the API described in http://docs.themoviedb.apiary.io if you find any error please submit an [add bug](https://github.com/cavestri/themoviedb-javascript-library/issues).
+The libray matches one a one with the API described in https://developers.themoviedb.org if you find any error please submit an [add bug](https://github.com/cavestri/themoviedb-javascript-library/issues).
 
 - [Configuration](https://github.com/cavestri/themoviedb-javascript-library/wiki/Configuration)
 - [Account](https://github.com/cavestri/themoviedb-javascript-library/wiki/Account)
@@ -69,8 +69,8 @@ The libray matches one a one with the API described in http://docs.themoviedb.ap
 - [Search](https://github.com/cavestri/themoviedb-javascript-library/wiki/Search)
 - [Timezones](https://github.com/cavestri/themoviedb-javascript-library/wiki/Timezones)
 - [TV](https://github.com/cavestri/themoviedb-javascript-library/wiki/TV)
-- [TV Seasons](https://github.com/cavestri/themoviedb-javascript-library/wiki/TV Seasons)
-- [TV Episodes](https://github.com/cavestri/themoviedb-javascript-library/wiki/TV Episodes)
+- [TV Seasons](https://github.com/cavestri/themoviedb-javascript-library/wiki/TV%20Seasons)
+- [TV Episodes](https://github.com/cavestri/themoviedb-javascript-library/wiki/TV%20Episodes)
 
 Status Code
 ===========
