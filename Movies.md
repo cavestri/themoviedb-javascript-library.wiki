@@ -41,8 +41,6 @@ Call the method:
 
 	theMovieDb.movies.getChanges({"id":76203 }, successCB, errorCB)
 
-
-
 **getCredits(options, parameter1, parameter2)**
 
 This method allows you to get the credits (casts and crew) of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
@@ -221,7 +219,7 @@ Call the method:
 
 **rate(options, body, parameter1, parameter2)**
 
-This method allows you to rate a movie, it accepts three parameters, the first one must be an object that must have a movie id, a rate value and a session_id, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to rate a movie, it accepts three parameters, the first one must be an object that must have a movie id and a session_id, the third parameter must be a rate value, the others two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/movies/rate-movie).
 
@@ -232,7 +230,7 @@ Call the method:
 
 **rateGuest(options, body, parameter1, parameter2)**
 
-This method allows you to rate a movie as guest, it accepts three parameters, the first one must be an object that must have a movie id, a guest_session_id and rate value, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to rate a movie as guest, it accepts three parameters, the first one must be an object that must have a movie id and a guest_session_id, the third parameter must be a rate value, the others two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/movies/rate-movie).
 
