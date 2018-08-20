@@ -1,6 +1,6 @@
 **getById(options, parameter1, parameter2)**
 
-This method allows you to get the primary information about a TV show by id, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the primary information about a TV show by id, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/get-tv-details).
 
@@ -10,7 +10,7 @@ Call the method:
 
 **getAccountStates(options, parameter1, parameter2)**
 
-This method allows you to get the status of whether or not the TV show has been rated or added to their favourite or watch lists, it accepts three parameters, the first one must be an object that must have a TV id and a session_id, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the status of whether or not the TV show has been rated or added to their favourite or watch lists, it accepts three parameters, the first one must be an object that must have a TV id and a session_id, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/get-tv-account-states).
 
@@ -21,7 +21,7 @@ Call the method:
 
 **getAccountStatesGuest(options, parameter1, parameter2)**
 
-This method allows you to get the status for a guest session whether or not the TV show has been rated or added to their favourite or watch lists, it accepts three parameters, the first one must be an object that must have a TV id and a guest_session_id, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the status for a guest session whether or not the TV show has been rated or added to their favourite or watch lists, it accepts three parameters, the first one must be an object that must have a TV id and a guest_session_id, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/get-tv-account-states).
 
@@ -31,7 +31,7 @@ Call the method:
 
 **getAlternativeTitles(options, parameter1, parameter2)**
 
-This method allows you to get the alternative titles for a specific TV show, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the alternative titles for a specific TV show, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/get-tv-alternative-titles).
 
@@ -41,7 +41,7 @@ Call the method:
 
 **getChanges(options, parameter1, parameter2)**
 
-This method allows you to get the changes for a specific TV show, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the changes for a specific TV show, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/get-tv-changes).
 
@@ -51,7 +51,7 @@ Call the method:
 
 **getContentRatings(options, parameter1, parameter2)**
 
-This method allows you to get the content ratings (certifications) for a specific TV show, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the content ratings (certifications) for a specific TV show, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/get-tv-content-ratings).
 
@@ -61,7 +61,7 @@ Call the method:
 
 **getCredits(options, parameter1, parameter2)**
 
-This method allows you to get the credits about a TV show, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the credits about a TV show, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/get-tv-credits).
 
@@ -71,7 +71,7 @@ Call the method:
 
 **getExternalIds(options, parameter1, parameter2)**
 
-This method allows you to get the externals ids (imdb_id, freebase_mid, freebase_id, tvrage_id) of a TV show, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the externals ids (imdb_id, freebase_mid, freebase_id, tvrage_id) of a TV show, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/get-tv-external-ids).
 
@@ -81,7 +81,7 @@ Call the method:
 
 **getImages(options, parameter1, parameter2)**
 
-This method allows you to get the images of a TV show, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the images of a TV show, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/get-tv-images).
 
@@ -92,7 +92,7 @@ Call the method:
 
 **getKeywords(options, parameter1, parameter2)**
 
-This method allows you to get the keywords for a specific TV show, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the keywords for a specific TV show, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/get-tv-keywords).
 
@@ -102,7 +102,7 @@ Call the method:
 
 **getRecommendations(options, parameter1, parameter2)**
 
-This method allows you to get the recommended TV shows for a specific TV show, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the recommended TV shows for a specific TV show, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/get-tv-recommendations).
 
@@ -112,7 +112,7 @@ Call the method:
 
 **getReviews(options, parameter1, parameter2)**
 
-This method allows you to get reviews for a specific TV show, it accepts three parameters, the first one must be an object that must have TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get reviews for a specific TV show, it accepts three parameters, the first one must be an object that must have TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/get-tv-reviews).
 
@@ -122,7 +122,7 @@ Call the method:
 
 **getScreenedTheatrically(options, parameter1, parameter2)**
 
-This method allows you to get a list of seasons or episodes that have been screened in a film festival or theatre, it accepts three parameters, the first one must be an object that must have TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get a list of seasons or episodes that have been screened in a film festival or theatre, it accepts three parameters, the first one must be an object that must have TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/get-screened-theatrically).
 
@@ -132,7 +132,7 @@ Call the method:
 
 **getSimilar(options, parameter1, parameter2)**
 
-This method allows you to get similar TV shows of a specific TV show, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get similar TV shows of a specific TV show, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/get-similar-tv-shows).
 
@@ -142,7 +142,7 @@ Call the method:
 
 **getTranslations(options, parameter1, parameter2)**
 
-This method allows you to get the translations of a specific TV show, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the translations of a specific TV show, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/get-tv-translations).
 
@@ -152,7 +152,7 @@ Call the method:
 
 **getVideos(options, parameter1, parameter2)**
 
-This method allows you to get the videos of a specific TV show, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the videos of a specific TV show, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/get-tv-videos).
 
@@ -172,7 +172,7 @@ Call the method:
 
 **getAiringToday(options, parameter1, parameter2)**
 
-This method allows you to get the list of TV shows that air today (without a specified timezone, this query defaults to EST: Eastern Time UTC-05:00), it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the list of TV shows that air today (without a specified timezone, this query defaults to EST: Eastern Time UTC-05:00), it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/get-tv-airing-today).
 
@@ -182,7 +182,7 @@ Call the method:
 
 **getOnTheAir(options, parameter1, parameter2)**
 
-This method allows you to get the list of TV shows that are currently on the air (this query looks for any TV show that has an episode with an air date in the next 7 days), it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the list of TV shows that are currently on the air (this query looks for any TV show that has an episode with an air date in the next 7 days), it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/get-tv-on-the-air).
 
@@ -192,7 +192,7 @@ Call the method:
 
 **getPopular(options, parameter1, parameter2)**
 
-This method allows you to get the list of popular TV shows (this list refreshes every day), it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the list of popular TV shows (this list refreshes every day), it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/get-popular-tv-shows).
 
@@ -202,7 +202,7 @@ Call the method:
 
 **getTopRated(options, parameter1, parameter2)**
 
-This method allows you to get the list of top rated TV shows (by default, this list will only include TV shows that have 2 or more votes and is refreshed every day), it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the list of top rated TV shows (by default, this list will only include TV shows that have 2 or more votes and is refreshed every day), it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/get-top-rated-tv).
 
@@ -213,20 +213,20 @@ Call the method:
 
 **rate(options, body, parameter1, parameter2)**
 
-This method allows you to rate a TV show, it accepts four parameters, the first one must be an object that must have a TV id and a session_id, the third parameter must be a rate value, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to rate a TV show, it accepts four parameters, the first one must be an object that must have a TV id and a session_id, the second parameter must be a rate value, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/rate-tv-show).
 
 Call the method:
 
-	theMovieDb.tv.rate({"session_id": <session_id>, "id": <TV_id>}, 8, successCB, errorCB)
+	theMovieDb.tv.rate({"session_id": <session_id>, "id": 1396}, 8, successCB, errorCB)
 
 **rateGuest(options, body, parameter1, parameter2)**
 
-This method allows you to rate a TV show as a guest, it accepts four parameters, the first one must be an object that must have a TV id and a session_id, the third parameter must be a rate value, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to rate a TV show as a guest, it accepts four parameters, the first one must be an object that must have a TV id and a session_id, the second parameter must be a rate value, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/rate-tv-show).
 
 Call the method:
 
-	theMovieDb.tv.rateGuest({"session_id": <session_id>, "id": <TV_id>}, 8, successCB, errorCB)
+	theMovieDb.tv.rateGuest({"session_id": <session_id>, "id": 1396}, 8, successCB, errorCB)
