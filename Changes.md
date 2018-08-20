@@ -3,7 +3,7 @@
 
 This method allows you to get a list of movie that have been edited, it accepts three parameters, the first one must be an object that could be empty or have the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#changes).
+See the allowed options [here](https://developers.themoviedb.org/3/changes/get-movie-change-list).
 
 Call the method:
 
@@ -13,7 +13,7 @@ Call the method:
 
 This method allows you to get a list of personas that have been edited, it accepts three parameters, the first one must be an object that could be empty or have the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#changes).
+See the allowed options [here](https://developers.themoviedb.org/3/changes/get-person-change-list).
 
 Call the method:
 
