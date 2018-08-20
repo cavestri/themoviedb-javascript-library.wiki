@@ -1,6 +1,6 @@
 **getById(options, parameter1, parameter2)**
 
-This method allows you to get the basic movie information for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the basic movie information for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-details).
 
@@ -11,7 +11,7 @@ Call the method:
 
 **getAccountStates(options, parameter1, parameter2)**
 
-This method allows you to get the status of whether or not the movie has been rated or added to their favourite or watch lists, it accepts three parameters, the first one must be an object that must have a movie id and a session_id, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the status of whether or not the movie has been rated or added to their favourite or watch lists, it accepts three parameters, the first one must be an object that must have a movie id and a session_id, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-account-states).
 
@@ -22,7 +22,7 @@ Call the method:
 
 **getAlternativeTitles(options, parameter1, parameter2)**
 
-This method allows you to get the alternative titles for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the alternative titles for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-alternative-titles).
 
@@ -33,7 +33,7 @@ Call the method:
 
 **getChanges(options, parameter1, parameter2)**
 
-This method allows you to get the changes for a specific movie id, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the changes for a specific movie id, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-changes).
 
@@ -43,7 +43,7 @@ Call the method:
 
 **getCredits(options, parameter1, parameter2)**
 
-This method allows you to get the credits (casts and crew) of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the credits (casts and crew) of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-credits).
 
@@ -54,7 +54,7 @@ Call the method:
 
 **getExternalIds(options, parameter1, parameter2)**
 
-This method allows you to get the external ids for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the external ids for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-external-ids).
 
@@ -65,7 +65,7 @@ Call the method:
 
 **getImages(options, parameter1, parameter2)**
 
-This method allows you to get the images for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the images for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-images).
 
@@ -76,7 +76,7 @@ Call the method:
 
 **getKeywords(options, parameter1, parameter2)**
 
-This method allows you to get the keywords for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the keywords for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-keywords).
 
@@ -87,7 +87,7 @@ Call the method:
 
 **getReleases(options, parameter1, parameter2)**
 
-This method allows you to get the releases of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the releases of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-release-dates).
 
@@ -98,7 +98,7 @@ Call the method:
 
 **getVideos(options, parameter1, parameter2)**
 
-This method allows you to get the videos of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the videos of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-videos).
 
@@ -109,7 +109,7 @@ Call the method:
 
 **getTranslations(options, parameter1, parameter2)**
 
-This method allows you to get the translations of the movie details for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the translations of the movie details for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-translations).
 
@@ -120,7 +120,7 @@ Call the method:
 
 **getRecommendations(options, parameter1, parameter2)**
 
-This method allows you to get the recommended movies for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the recommended movies for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-recommendations).
 
@@ -131,7 +131,7 @@ Call the method:
 
 **getSimilarMovies(options, parameter1, parameter2)**
 
-This method allows you to get similar movies of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get similar movies of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/movies/get-similar-movies).
 
@@ -142,7 +142,7 @@ Call the method:
 
 **getReviews(options, parameter1, parameter2)**
 
-This method allows you to get reviews for a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get reviews for a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-reviews).
 
@@ -153,7 +153,7 @@ Call the method:
 
 **getLists(options, parameter1, parameter2)**
 
-This method allows you to get the lists that the movie belongs to, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the lists that the movie belongs to, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-lists).
 
@@ -175,7 +175,7 @@ Call the method:
 
 **getNowPlaying(options, parameter1, parameter2)**
 
-This method allows you to get the list of movies playing in theatres (this list refreshes every day), it accepts three parameters, the first one must be an object that can be empty or can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the list of movies playing in theatres (this list refreshes every day), it accepts three parameters, the first one must be an object that can be empty or can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/movies/get-now-playing).
 
@@ -186,7 +186,7 @@ Call the method:
 
 **getPopular(options, parameter1, parameter2)**
 
-This method allows you to get the list of popular movies on The Movie Database (this list refreshes every day), it accepts three parameters, the first one must be an object that can be empty or can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the list of popular movies on The Movie Database (this list refreshes every day), it accepts three parameters, the first one must be an object that can be empty or can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/movies/get-popular-movies).
 
@@ -197,7 +197,7 @@ Call the method:
 
 **getTopRated(options, parameter1, parameter2)**
 
-This method allows you to get the list of top rated movies, by default, this list will only include movies that have 10 or more votes (this list refreshes every day), it accepts three parameters, the first one must be an object that can be empty or can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the list of top rated movies, by default, this list will only include movies that have 10 or more votes (this list refreshes every day), it accepts three parameters, the first one must be an object that can be empty or can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/movies/get-top-rated-movies).
 
@@ -208,7 +208,7 @@ Call the method:
 
 **getUpcoming(options, parameter1, parameter2)**
 
-This method allows you to get the list of upcoming movies (this list refreshes every day), it accepts three parameters, the first one must be an object that can be empty or can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the list of upcoming movies (this list refreshes every day), it accepts three parameters, the first one must be an object that can be empty or can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/movies/get-upcoming).
 
@@ -219,7 +219,7 @@ Call the method:
 
 **rate(options, body, parameter1, parameter2)**
 
-This method allows you to rate a movie, it accepts three parameters, the first one must be an object that must have a movie id and a session_id, the third parameter must be a rate value, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to rate a movie, it accepts four parameters, the first one must be an object that must have a movie id and a session_id, the second parameter must be a rate value, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/movies/rate-movie).
 
@@ -230,7 +230,7 @@ Call the method:
 
 **rateGuest(options, body, parameter1, parameter2)**
 
-This method allows you to rate a movie as guest, it accepts three parameters, the first one must be an object that must have a movie id and a guest_session_id, the third parameter must be a rate value, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to rate a movie as guest, it accepts four parameters, the first one must be an object that must have a movie id and a guest_session_id, the second parameter must be a rate value, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/movies/rate-movie).
 
