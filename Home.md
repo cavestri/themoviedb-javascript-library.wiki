@@ -67,7 +67,6 @@ The libray matches one a one with the API described in https://developers.themov
 - [People](https://github.com/cavestri/themoviedb-javascript-library/wiki/People)
 - [Reviews](https://github.com/cavestri/themoviedb-javascript-library/wiki/Reviews)
 - [Search](https://github.com/cavestri/themoviedb-javascript-library/wiki/Search)
-- [Timezones](https://github.com/cavestri/themoviedb-javascript-library/wiki/Timezones)
 - [TV](https://github.com/cavestri/themoviedb-javascript-library/wiki/TV)
 - [TV Seasons](https://github.com/cavestri/themoviedb-javascript-library/wiki/TV%20Seasons)
 - [TV Episodes](https://github.com/cavestri/themoviedb-javascript-library/wiki/TV%20Episodes)
