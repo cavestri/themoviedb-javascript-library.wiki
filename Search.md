@@ -38,16 +38,6 @@ Call the method:
 
 	theMovieDb.search.getPerson({"query":"Brad%20Pitt"}, successCB, errorCB)
 
-**getList(options, parameter1, parameter2)**
-
-This method allows you to search for lists by name and description, it accepts three parameters, the first one must be an object that must have a query (CGI escaped string) and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
-
-See the allowed options [here](http://docs.themoviedb.apiary.io/#search).
-
-Call the method:
-
-	theMovieDb.search.getList({"query":"Best%20Picture%20Nominations"}, successCB, errorCB)
-
 **getCompany(options, parameter1, parameter2)**
 
 This method allows you to search companies by name, it accepts three parameters, the first one must be an object that must have a query (CGI escaped string) and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
