@@ -48,16 +48,6 @@ Call the method:
 
 	theMovieDb.tv.getTranslations({"id":1396}, successCB, errorCB)
 
-**getOnTheAir(options, parameter1, parameter2)**
-
-This method allows you to get the list of TV shows that are currently on the air (this query looks for any TV show that has an episode with an air date in the next 7 days), it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
-
-See the allowed options [here](http://docs.themoviedb.apiary.io/#tv).
-
-Call the method:
-
-	theMovieDb.tv.getOnTheAir({}, successCB, errorCB)
-
 **getAiringToday(options, parameter1, parameter2)**
 
 This method allows you to get the list of TV shows that air today (without a specified timezone, this query defaults to EST: Eastern Time UTC-05:00), it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
@@ -68,15 +58,15 @@ Call the method:
 
 	theMovieDb.tv.getAiringToday({}, successCB, errorCB)
 
-**getTopRated(options, parameter1, parameter2)**
+**getOnTheAir(options, parameter1, parameter2)**
 
-This method allows you to get the list of top rated TV shows (by default, this list will only include TV shows that have 2 or more votes and is refreshed every day), it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the list of TV shows that are currently on the air (this query looks for any TV show that has an episode with an air date in the next 7 days), it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](http://docs.themoviedb.apiary.io/#tv).
 
 Call the method:
 
-	theMovieDb.tv.getTopRated({}, successCB, errorCB)
+	theMovieDb.tv.getOnTheAir({}, successCB, errorCB)
 
 **getPopular(options, parameter1, parameter2)**
 
@@ -87,3 +77,13 @@ See the allowed options [here](http://docs.themoviedb.apiary.io/#tv).
 Call the method:
 
 	theMovieDb.tv.getPopular({}, successCB, errorCB)
+
+**getTopRated(options, parameter1, parameter2)**
+
+This method allows you to get the list of top rated TV shows (by default, this list will only include TV shows that have 2 or more votes and is refreshed every day), it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#tv).
+
+Call the method:
+
+	theMovieDb.tv.getTopRated({}, successCB, errorCB)
