@@ -1,3 +1,14 @@
+**getMulti(options, parameter1, parameter2)**
+
+This method allows you to search for movies, TV shows and people in a single request, it accepts three parameters, the first one must be an object that must have a query (CGI escaped string) and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](https://developers.themoviedb.org/3/search/multi-search).
+
+Call the method:
+
+	theMovieDb.search.getMulti({"query":"Game%20Of%20Thrones"}, successCB, errorCB)
+
+
 **getMovie(options, parameter1, parameter2)**
 
 This method allows you to search for movies by title, it accepts three parameters, the first one must be an object that must have a query (CGI escaped string) and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
