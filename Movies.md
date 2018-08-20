@@ -31,6 +31,29 @@ Call the method:
 	theMovieDb.movies.getAlternativeTitles({"id":76203 }, successCB, errorCB)
 
 
+**getChanges(options, parameter1, parameter2)**
+
+This method allows you to get the changes for a specific movie id, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+
+Call the method:
+
+	theMovieDb.movies.getChanges({"id":76203 }, successCB, errorCB)
+
+
+
+**getCredits(options, parameter1, parameter2)**
+
+This method allows you to get the credits (casts and crew) of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+
+Call the method:
+
+	theMovieDb.movies.getCredits({"id":76203 }, successCB, errorCB)
+
+
 **getExternalIds(options, parameter1, parameter2)**
 
 This method allows you to get the external ids for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
@@ -40,6 +63,50 @@ See the allowed options [here](https://developers.themoviedb.org/3/movies/get-mo
 Call the method:
 
 	theMovieDb.movies.getExternalIds({"id":76203 }, successCB, errorCB)
+
+
+**getImages(options, parameter1, parameter2)**
+
+This method allows you to get the images for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+
+Call the method:
+
+	theMovieDb.movies.getImages({"id":76203 }, successCB, errorCB)
+
+
+**getKeywords(options, parameter1, parameter2)**
+
+This method allows you to get the keywords for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+
+Call the method:
+
+	theMovieDb.movies.getKeywords({"id":76203}, successCB, errorCB)
+
+
+**getReleases(options, parameter1, parameter2)**
+
+This method allows you to get the releases of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+
+Call the method:
+
+	theMovieDb.movies.getReleases({"id": 76203}, successCB, errorCB)
+
+
+**getVideos(options, parameter1, parameter2)**
+
+This method allows you to get the videos of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+
+Call the method:
+
+	theMovieDb.movies.getVideos({"id":76203}, successCB, errorCB)
 
 
 **getTranslations(options, parameter1, parameter2)**
@@ -64,56 +131,6 @@ Call the method:
 	theMovieDb.movies.getRecommendations({"id":76203 }, successCB, errorCB)
 
 
-**getImages(options, parameter1, parameter2)**
-
-This method allows you to get the images for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
-
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
-
-Call the method:
-
-	theMovieDb.movies.getImages({"id":76203 }, successCB, errorCB)
-
-**getKeywords(options, parameter1, parameter2)**
-
-This method allows you to get the keywords for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
-
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
-
-Call the method:
-
-	theMovieDb.movies.getKeywords({"id":76203}, successCB, errorCB)
-
-**getReleases(options, parameter1, parameter2)**
-
-This method allows you to get the releases of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
-
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
-
-Call the method:
-
-	theMovieDb.movies.getReleases({"id": 76203}, successCB, errorCB)
-
-**getVideos(options, parameter1, parameter2)**
-
-This method allows you to get the videos of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
-
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
-
-Call the method:
-
-	theMovieDb.movies.getVideos({"id":76203}, successCB, errorCB)
-
-**getCredits(options, parameter1, parameter2)**
-
-This method allows you to get the credits (casts and crew) of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
-
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
-
-Call the method:
-
-	theMovieDb.movies.getCredits({"id":76203 }, successCB, errorCB)
-
 **getSimilarMovies(options, parameter1, parameter2)**
 
 This method allows you to get similar movies of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
@@ -123,6 +140,7 @@ See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
 Call the method:
 
 	theMovieDb.movies.getSimilarMovies({"id":76203 }, successCB, errorCB)
+
 
 **getReviews(options, parameter1, parameter2)**
 
@@ -134,6 +152,7 @@ Call the method:
 
 	theMovieDb.movies.getReviews({"id":76203 }, successCB, errorCB)
 
+
 **getLists(options, parameter1, parameter2)**
 
 This method allows you to get the lists that the movie belongs to, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
@@ -144,17 +163,8 @@ Call the method:
 
 	theMovieDb.movies.getLists({"id":76203 }, successCB, errorCB)
 
-**getChanges(options, parameter1, parameter2)**
 
-This method allows you to get the changes for a specific movie id, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
-
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
-
-Call the method:
-
-	theMovieDb.movies.getChanges({"id":76203 }, successCB, errorCB)
-
-**getLatest(options, parameter1, parameter2)**
+**getLatest(parameter1, parameter2)**
 
 This method allows you to get the latest movie added, it accepts two parameters that must be functions and will be used as callbacks for the request.
 
@@ -164,15 +174,6 @@ Call the method:
 
 	theMovieDb.movies.getLatest(successCB, errorCB)
 
-**getUpcoming(options, parameter1, parameter2)**
-
-This method allows you to get the list of upcoming movies (this list refreshes every day), it accepts three parameters, the first one must be an object that can be empty or can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
-
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
-
-Call the method:
-
-	theMovieDb.movies.getUpcoming({}, successCB, errorCB)
 
 **getNowPlaying(options, parameter1, parameter2)**
 
@@ -184,6 +185,7 @@ Call the method:
 
 	theMovieDb.movies.getNowPlaying({}, successCB, errorCB)
 
+
 **getPopular(options, parameter1, parameter2)**
 
 This method allows you to get the list of popular movies on The Movie Database (this list refreshes every day), it accepts three parameters, the first one must be an object that can be empty or can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
@@ -193,6 +195,7 @@ See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
 Call the method:
 
 	theMovieDb.movies.getPopular({}, successCB, errorCB)
+
 
 **getTopRated(options, parameter1, parameter2)**
 
@@ -204,6 +207,18 @@ Call the method:
 
 	theMovieDb.movies.getTopRated({}, successCB, errorCB)
 
+
+**getUpcoming(options, parameter1, parameter2)**
+
+This method allows you to get the list of upcoming movies (this list refreshes every day), it accepts three parameters, the first one must be an object that can be empty or can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+
+Call the method:
+
+	theMovieDb.movies.getUpcoming({}, successCB, errorCB)
+
+
 **rate(options, body, parameter1, parameter2)**
 
 This method allows you to rate a movie, it accepts three parameters, the first one must be an object that must have a movie id, a rate value and a session_id, the others two parameters must be functions and will be used as callbacks for the request.
@@ -214,6 +229,7 @@ Call the method:
 
 	theMovieDb.movies.rate({"session_id": <session_id>, "id": <movie_id>}, 8, successCB, errorCB)
 
+
 **rateGuest(options, body, parameter1, parameter2)**
 
 This method allows you to rate a movie as guest, it accepts three parameters, the first one must be an object that must have a movie id, a guest_session_id and rate value, the others two parameters must be functions and will be used as callbacks for the request.
@@ -223,3 +239,4 @@ See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
 Call the method:
 
 	theMovieDb.movies.rate({"guest_session_id": <guest_session_id>, "id": <movie_id>}, 8, successCB, errorCB)
+
