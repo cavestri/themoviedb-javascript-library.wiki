@@ -2,7 +2,7 @@
 
 This method allows you to get the primary information about a TV episode by combination of a season and episode number, it accepts three parameters, the first one must be an object that must have a TV id, a season_number and a episode_number, the other two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#tvseasons).
+See the allowed options [here](https://developers.themoviedb.org/3/tv-episodes/get-tv-episode-details).
 
 Call the method:
 
@@ -43,7 +43,7 @@ Call the method:
 
 This method allows you to get the TV episode credits by combination of season and episode number, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#tvseasons).
+See the allowed options [here](https://developers.themoviedb.org/3/tv-episodes/get-tv-episode-credits).
 
 Call the method:
 
@@ -53,7 +53,7 @@ Call the method:
 
 This method allows you to get the external ids (imdb_id, freebase_mid, freebase_id, tvrage_id) for a TV episode by comabination of a season and episode number, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#tvseasons).
+See the allowed options [here](https://developers.themoviedb.org/3/tv-episodes/get-tv-episode-external-ids).
 
 Call the method:
 
@@ -63,7 +63,7 @@ Call the method:
 
 This method allows you to get the images (episode stills) for a TV episode by combination of a season and episode number (since episode stills don't have a language, this call will always return all images), it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#tvseasons).
+See the allowed options [here](https://developers.themoviedb.org/3/tv-episodes/get-tv-episode-images).
 
 Call the method:
 
