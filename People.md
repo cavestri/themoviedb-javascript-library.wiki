@@ -58,6 +58,16 @@ Call the method:
 
 	theMovieDb.people.getImages({"id":287}, successCB, errorCB)
 
+**getTaggedImages(options, parameter1, parameter2)**
+
+This method allows you to get the images that a specific person has been tagged in, it accepts three parameters, the first one must be an object that must have a person id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](https://developers.themoviedb.org/3/people/get-tagged-images).
+
+Call the method:
+
+	theMovieDb.people.getTaggedImages({"id":287}, successCB, errorCB)
+
 **getChanges(options, parameter1, parameter2)**
 
 This method allows you to get the changes for a specific person id, it accepts three parameters, the first one must be an object that must have a person id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
