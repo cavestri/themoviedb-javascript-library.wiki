@@ -1,6 +1,6 @@
 **getById(options, parameter1, parameter2)**
 
-This method allows you to get the primary information about a TV season by its season number, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the primary information about a TV season by its season number, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv-seasons/get-tv-season-details).
 
@@ -42,7 +42,7 @@ Call the method:
 
 **getCredits(options, parameter1, parameter2)**
 
-This method allows you to get the cast & crew credits for a TV season by season number, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the cast & crew credits for a TV season by season number, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv-seasons/get-tv-season-credits).
 
@@ -52,7 +52,7 @@ Call the method:
 
 **getExternalIds(options, parameter1, parameter2)**
 
-This method allows you to get the external ids (imdb_id, freebase_mid, freebase_id, tvrage_id) for a TV season by season number, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the external ids (imdb_id, freebase_mid, freebase_id, tvrage_id) for a TV season by season number, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv-seasons/get-tv-season-external-ids).
 
@@ -62,7 +62,7 @@ Call the method:
 
 **getImages(options, parameter1, parameter2)**
 
-This method allows you to get the images for a TV season by season number, it accepts three parameters, the first one must be an object that must have a TV id, a season_number and one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the images for a TV season by season number, it accepts three parameters, the first one must be an object that must have a TV id, a season_number and one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv-seasons/get-tv-season-images).
 
@@ -72,7 +72,7 @@ Call the method:
 
 **getVideos(options, parameter1, parameter2)**
 
-This method allows you to get the videos for a TV season by season number, it accepts three parameters, the first one must be an object that must have a TV id, a season_number and one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the videos for a TV season by season number, it accepts three parameters, the first one must be an object that must have a TV id, a season_number and one (or more) of the allowed options, the other two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv-seasons/get-tv-season-videos).
 
