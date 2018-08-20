@@ -53,6 +53,17 @@ Call the method:
 	theMovieDb.movies.getTranslations({"id":76203 }, successCB, errorCB)
 
 
+**getRecommendations(options, parameter1, parameter2)**
+
+This method allows you to get the recommended movies for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-recommendations).
+
+Call the method:
+
+	theMovieDb.movies.getRecommendations({"id":76203 }, successCB, errorCB)
+
+
 **getImages(options, parameter1, parameter2)**
 
 This method allows you to get the images for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
