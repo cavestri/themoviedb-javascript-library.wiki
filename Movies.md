@@ -2,7 +2,7 @@
 
 This method allows you to get the basic movie information for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-details).
 
 Call the method:
 
@@ -24,7 +24,7 @@ Call the method:
 
 This method allows you to get the alternative titles for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-alternative-titles).
 
 Call the method:
 
@@ -35,7 +35,7 @@ Call the method:
 
 This method allows you to get the changes for a specific movie id, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-changes).
 
 Call the method:
 
@@ -47,7 +47,7 @@ Call the method:
 
 This method allows you to get the credits (casts and crew) of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-credits).
 
 Call the method:
 
@@ -69,7 +69,7 @@ Call the method:
 
 This method allows you to get the images for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-images).
 
 Call the method:
 
@@ -80,7 +80,7 @@ Call the method:
 
 This method allows you to get the keywords for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-keywords).
 
 Call the method:
 
@@ -91,7 +91,7 @@ Call the method:
 
 This method allows you to get the releases of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-release-dates).
 
 Call the method:
 
@@ -102,7 +102,7 @@ Call the method:
 
 This method allows you to get the videos of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-videos).
 
 Call the method:
 
@@ -135,7 +135,7 @@ Call the method:
 
 This method allows you to get similar movies of a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+See the allowed options [here](https://developers.themoviedb.org/3/movies/get-similar-movies).
 
 Call the method:
 
@@ -146,7 +146,7 @@ Call the method:
 
 This method allows you to get reviews for a movie, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-reviews).
 
 Call the method:
 
@@ -157,7 +157,7 @@ Call the method:
 
 This method allows you to get the lists that the movie belongs to, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-lists).
 
 Call the method:
 
@@ -168,7 +168,7 @@ Call the method:
 
 This method allows you to get the latest movie added, it accepts two parameters that must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+See the allowed options [here](https://developers.themoviedb.org/3/movies/get-latest-movie).
 
 Call the method:
 
@@ -179,7 +179,7 @@ Call the method:
 
 This method allows you to get the list of movies playing in theatres (this list refreshes every day), it accepts three parameters, the first one must be an object that can be empty or can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+See the allowed options [here](https://developers.themoviedb.org/3/movies/get-now-playing).
 
 Call the method:
 
@@ -190,7 +190,7 @@ Call the method:
 
 This method allows you to get the list of popular movies on The Movie Database (this list refreshes every day), it accepts three parameters, the first one must be an object that can be empty or can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+See the allowed options [here](https://developers.themoviedb.org/3/movies/get-popular-movies).
 
 Call the method:
 
@@ -201,7 +201,7 @@ Call the method:
 
 This method allows you to get the list of top rated movies, by default, this list will only include movies that have 10 or more votes (this list refreshes every day), it accepts three parameters, the first one must be an object that can be empty or can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+See the allowed options [here](https://developers.themoviedb.org/3/movies/get-top-rated-movies).
 
 Call the method:
 
@@ -212,7 +212,7 @@ Call the method:
 
 This method allows you to get the list of upcoming movies (this list refreshes every day), it accepts three parameters, the first one must be an object that can be empty or can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+See the allowed options [here](https://developers.themoviedb.org/3/movies/get-upcoming).
 
 Call the method:
 
@@ -223,7 +223,7 @@ Call the method:
 
 This method allows you to rate a movie, it accepts three parameters, the first one must be an object that must have a movie id, a rate value and a session_id, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+See the allowed options [here](https://developers.themoviedb.org/3/movies/rate-movie).
 
 Call the method:
 
@@ -234,7 +234,7 @@ Call the method:
 
 This method allows you to rate a movie as guest, it accepts three parameters, the first one must be an object that must have a movie id, a guest_session_id and rate value, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
+See the allowed options [here](https://developers.themoviedb.org/3/movies/rate-movie).
 
 Call the method:
 
