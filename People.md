@@ -2,7 +2,7 @@
 
 This method allows you to get the general person information for a specific id, it accepts three parameters, the first one must be an object that must have a person id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#people).
+See the allowed options [here](https://developers.themoviedb.org/3/people/get-person-details).
 
 Call the method:
 
@@ -12,7 +12,7 @@ Call the method:
 
 This method allows you to get the movie credits for a specific person id, it accepts three parameters, the first one must be an object that must have a person id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#people).
+See the allowed options [here](https://developers.themoviedb.org/3/people/get-person-movie-credits).
 
 Call the method:
 
@@ -22,7 +22,7 @@ Call the method:
 
 This method allows you to get the TV credits for a specific person id, it accepts three parameters, the first one must be an object that must have a person id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#people).
+See the allowed options [here](https://developers.themoviedb.org/3/people/get-person-tv-credits).
 
 Call the method:
 
@@ -32,7 +32,7 @@ Call the method:
 
 This method allows you to get the combined (movie and TV) credits for a specific person id, it accepts three parameters, the first one must be an object that must have a person id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#people).
+See the allowed options [here](https://developers.themoviedb.org/3/people/get-person-combined-credits).
 
 Call the method:
 
@@ -42,7 +42,7 @@ Call the method:
 
 This method allows you to get the external ids (imdb_id, freebase_mid, freebase_id, tvrage_id) for a specific person id, it accepts three parameters, the first one must be an object that must have a person id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#people).
+See the allowed options [here](https://developers.themoviedb.org/3/people/get-person-external-ids).
 
 Call the method:
 
@@ -52,7 +52,7 @@ Call the method:
 
 This method allows you to get the images for a specific person id, it accepts three parameters, the first one must be an object that must have a person id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#people).
+See the allowed options [here](https://developers.themoviedb.org/3/people/get-person-images).
 
 Call the method:
 
@@ -72,7 +72,7 @@ Call the method:
 
 This method allows you to get the changes for a specific person id, it accepts three parameters, the first one must be an object that must have a person id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#people).
+See the allowed options [here](https://developers.themoviedb.org/3/people/get-person-changes).
 
 Call the method:
 
@@ -82,18 +82,18 @@ Call the method:
 
 This method allows you to get the list of popular people on The Movie Database (this list refreshes every day), it accepts three parameters, the first one must be an object that can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#people).
+See the allowed options [here](https://developers.themoviedb.org/3/people/get-popular-people).
 
 Call the method:
 
 	theMovieDb.people.getPopular({"id":287}, successCB, errorCB)
 
-**getLatest(options, parameter1, parameter2)**
+**getLatest(parameter1, parameter2)**
 
 This method allows you to get the latest person id, it accepts two parameters that must be functions and will be used as callbacks for the request.
 
-See the allowed options [here](http://docs.themoviedb.apiary.io/#people).
+See the allowed options [here](https://developers.themoviedb.org/3/people/get-latest-person).
 
 Call the method:
 
-	theMovieDb.people.getLatest({"id":287}, successCB, errorCB)
+	theMovieDb.people.getLatest(successCB, errorCB)
