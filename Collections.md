@@ -1,4 +1,4 @@
-**getCollection(options, parameter1, parameter2)**
+**getDetails(options, parameter1, parameter2)**
 
 This method allows you to get the basic collection information for a specific collection id, it accepts three parameters, the first one must be an object that must have a collection id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
@@ -6,7 +6,7 @@ See the allowed options [here](https://developers.themoviedb.org/3/collections/g
 
 Call the method:
 
-	theMovieDb.collections.getCollection({"id": 10}, successCB, errorCB);
+	theMovieDb.collections.getDetails({"id": 10}, successCB, errorCB);
 
 
 **getCollectionImages(options, parameter1, parameter2)**
