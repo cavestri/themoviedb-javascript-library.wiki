@@ -10,7 +10,7 @@ Call the method:
 
 **validateUser(options, parameter1, parameter2)**
 
-This method allows you to authenticate a user with a TMDb username and password, it accepts three parameters, the first one must be an object that must have a toke, username and password, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to authenticate a user with a TMDb username and password, it accepts three parameters, the first one must be an object that must have a toke, username and password, the other two parameters must be functions and will be used as callbacks for the request.
 
 Call the method:
 
@@ -18,7 +18,7 @@ Call the method:
 
 **generateSession(options, parameter1, parameter2)**
 
-This method allows you to generate a session id for user based authentication (A session id is required in order to use any of the write methods), it accepts three parameters, the first one must be an object that must have a token, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to generate a session id for user based authentication (A session id is required in order to use any of the write methods), it accepts three parameters, the first one must be an object that must have a token, the other two parameters must be functions and will be used as callbacks for the request.
 
 Call the method:
 
