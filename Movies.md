@@ -8,6 +8,18 @@ Call the method:
 
 	theMovieDb.movies.getById({"id":76203 }, successCB, errorCB)
 
+
+**getAccountStates(options, parameter1, parameter2)**
+
+This method allows you to get the status of whether or not the movie has been rated or added to their favourite or watch lists, it accepts three parameters, the first one must be an object that must have a movie id and a session_id, the others two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](https://developers.themoviedb.org/3/movies/get-movie-account-states).
+
+Call the method:
+
+	theMovieDb.movies.getAccountStates({"session_id": <session_id>, "id": 76203}, successCB, errorCB)
+
+
 **getAlternativeTitles(options, parameter1, parameter2)**
 
 This method allows you to get the alternative titles for a specific movie id, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
@@ -157,16 +169,6 @@ See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
 Call the method:
 
 	theMovieDb.movies.getTopRated({}, successCB, errorCB)
-
-**getStatus(options, parameter1, parameter2)**
-
-This method allows you to get the status of whether or not the movie has been rated or added to their favourite or watch lists, it accepts three parameters, the first one must be an object that must have a movie id and a session_id, the others two parameters must be functions and will be used as callbacks for the request.
-
-See the allowed options [here](http://docs.themoviedb.apiary.io/#movies).
-
-Call the method:
-
-	theMovieDb.movies.getStatus({"session_id": <session_id>, "id": 76203}, successCB, errorCB)
 
 **rate(options, body, parameter1, parameter2)**
 
