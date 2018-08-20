@@ -102,7 +102,7 @@ Call the method:
 
 **getRecommendations(options, parameter1, parameter2)**
 
-This method allows you to get the recommended movies for a specific TV show, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the recommended TV shows for a specific TV show, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/get-tv-recommendations).
 
@@ -132,7 +132,7 @@ Call the method:
 
 **getSimilar(options, parameter1, parameter2)**
 
-This method allows you to get similar movies of a specific TV show, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get similar TV shows of a specific TV show, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/get-similar-tv-shows).
 
@@ -152,7 +152,7 @@ Call the method:
 
 **getVideos(options, parameter1, parameter2)**
 
-This method allows you to get the videos of a specific TV show, it accepts three parameters, the first one must be an object that must have a movie id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
+This method allows you to get the videos of a specific TV show, it accepts three parameters, the first one must be an object that must have a TV id and can have one (or more) of the allowed options, the others two parameters must be functions and will be used as callbacks for the request.
 
 See the allowed options [here](https://developers.themoviedb.org/3/tv/get-tv-videos).
 
