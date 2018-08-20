@@ -59,7 +59,6 @@ The libray matches one a one with the API described in https://developers.themov
 - [Discover](https://github.com/cavestri/themoviedb-javascript-library/wiki/Discover)
 - [Find](https://github.com/cavestri/themoviedb-javascript-library/wiki/Find)
 - [Genres](https://github.com/cavestri/themoviedb-javascript-library/wiki/Genres)
-- [Jobs](https://github.com/cavestri/themoviedb-javascript-library/wiki/Jobs)
 - [Keywords](https://github.com/cavestri/themoviedb-javascript-library/wiki/Keywords)
 - [Lists](https://github.com/cavestri/themoviedb-javascript-library/wiki/Lists)
 - [Movies](https://github.com/cavestri/themoviedb-javascript-library/wiki/Movies)
