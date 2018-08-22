@@ -236,7 +236,7 @@ See the allowed options [here](https://developers.themoviedb.org/3/movies/rate-m
 
 Call the method:
 
-	theMovieDb.movies.rate({"guest_session_id": <guest_session_id>, "id": 76203}, 8, successCB, errorCB)
+	theMovieDb.movies.rateGuest({"guest_session_id": <guest_session_id>, "id": 76203}, 8, successCB, errorCB)
 
 
 **removeRate(options, parameter1, parameter2)**
