@@ -221,6 +221,7 @@ Call the method:
 
 	theMovieDb.tv.rate({"session_id": <session_id>, "id": 1396}, 8, successCB, errorCB)
 
+
 **rateGuest(options, body, parameter1, parameter2)**
 
 This method allows you to rate a TV show as a guest, it accepts four parameters, the first one must be an object that must have a TV id and a session_id, the second parameter must be a rate value, the other two parameters must be functions and will be used as callbacks for the request.
@@ -230,3 +231,25 @@ See the allowed options [here](https://developers.themoviedb.org/3/tv/rate-tv-sh
 Call the method:
 
 	theMovieDb.tv.rateGuest({"session_id": <session_id>, "id": 1396}, 8, successCB, errorCB)
+
+
+**removeRate(options, parameter1, parameter2)**
+
+This method allows you to remove a rating for a TV show, it accepts three parameters, the first one must be an object that must have a TV id and a session_id, the other two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](https://developers.themoviedb.org/3/tv/delete-tv-show-rating).
+
+Call the method:
+
+	theMovieDb.tv.removeRate({"session_id": <session_id>, "id": 1396}, successCB, errorCB)
+
+
+**removeRateGuest(options, parameter1, parameter2)**
+
+This method allows you to remove a rating for a TV show in a guest session, it accepts three parameters, the first one must be an object that must have a TV id and a guest_session_id, the other two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](https://developers.themoviedb.org/3/tv/delete-tv-show-rating).
+
+Call the method:
+
+	theMovieDb.tv.removeRateGuest({"guest_session_id": <guest_session_id>, "id": 1396}, successCB, errorCB)
