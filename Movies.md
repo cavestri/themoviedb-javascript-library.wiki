@@ -225,7 +225,7 @@ See the allowed options [here](https://developers.themoviedb.org/3/movies/rate-m
 
 Call the method:
 
-	theMovieDb.movies.rate({"session_id": <session_id>, "id": <movie_id>}, 8, successCB, errorCB)
+	theMovieDb.movies.rate({"session_id": <session_id>, "id": 76203}, 8, successCB, errorCB)
 
 
 **rateGuest(options, body, parameter1, parameter2)**
@@ -236,5 +236,26 @@ See the allowed options [here](https://developers.themoviedb.org/3/movies/rate-m
 
 Call the method:
 
-	theMovieDb.movies.rate({"guest_session_id": <guest_session_id>, "id": <movie_id>}, 8, successCB, errorCB)
+	theMovieDb.movies.rate({"guest_session_id": <guest_session_id>, "id": 76203}, 8, successCB, errorCB)
 
+
+**removeRate(options, parameter1, parameter2)**
+
+This method allows you to remove a rating for a movie, it accepts three parameters, the first one must be an object that must have a movie id and a session_id, the other two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](https://developers.themoviedb.org/3/movies/delete-movie-rating).
+
+Call the method:
+
+	theMovieDb.movies.removeRate({"session_id": <session_id>, "id": 76203}, successCB, errorCB)
+
+
+**removeRateGuest(options, parameter1, parameter2)**
+
+This method allows you to remove a rating for a movie in a guest session, it accepts three parameters, the first one must be an object that must have a movie id and a guest_session_id, the other two parameters must be functions and will be used as callbacks for the request.
+
+See the allowed options [here](https://developers.themoviedb.org/3/movies/delete-movie-rating).
+
+Call the method:
+
+	theMovieDb.movies.removeRateGuest({"guest_session_id": <guest_session_id>, "id": 76203}, successCB, errorCB)
