@@ -1,6 +1,6 @@
 Hello, this is the main page of the **wiki**, here you will find some examples about the use of the javascript library.
 
-Before start you will need a **valid api key** to interact with the **RESTful API** of [themoviedb.org](http://www.themoviedb.org/documentation/api "themoviedb.org RESTful API"), please go to their website and ask for one.
+Before you start you will need a **valid api key** to interact with the **RESTful API** of [themoviedb.org](http://www.themoviedb.org/documentation/api "themoviedb.org RESTful API"), please go to their website and ask for one.
 
 Once you have the api key, you can start using the library, below you will find all the available methods including the description and usage example of each of them.
 
@@ -16,11 +16,11 @@ At the top of the **themoviedb.js** file you will see something like:
     images_uri: "http://image.tmdb.org/t/p/",
     timeout: 2000,
 
-You will need update the **api_key** variable with your api key, you can do it modifying the file directly or programmatically, by example:
+You will need to update the **api_key** variable with your api key, you can do this by modifying the file directly or programmatically, for example:
 
 	theMovieDb.common.api_key = "apikey";
 
-Currently the **RESTful API** allow the use of **SSL** conections, if you like to use that feature you will need change the **base_uri** parameter and **images_uri**, as follow:
+Currently the **RESTful API** allow the use of **SSL** conections, if you like to use that feature you will need to change the **base_uri** parameter and **images_uri**, as follow:
 
 	theMovieDb.common.base_uri = "https://api.themoviedb.org/3/";
 
@@ -28,7 +28,7 @@ and
 
 	theMovieDb.common.images_uri = "https://image.tmdb.org/t/p/";
 
-The last configuration parameter is the timeout, currently is set to 5000 milliseconds (5 seconds) but you can change it:
+The last configuration parameter is the timeout, currently it is set to 5000 milliseconds (5 seconds) but you can change it:
 
 	theMovieDb.common.timeout = 2000
 
@@ -36,7 +36,7 @@ API Methods
 ===========
 
 
-In the examples for each method i'm using two callbacks functions (one for success and one for error responses) that you could define like:
+In this example i'm using two callbacks functions (one for success and one for error responses) that you can define like:
 
 	function successCB(data) {
 		console.log("Success callback: " + data);
@@ -46,7 +46,7 @@ In the examples for each method i'm using two callbacks functions (one for succe
             	console.log("Error callback: " + data);
         };
 
-The libray matches one a one with the API described in https://developers.themoviedb.org if you find any error please submit an [add bug](https://github.com/cavestri/themoviedb-javascript-library/issues).
+The libray matches one on one with the API described in https://developers.themoviedb.org if you find any error please submit an [add bug](https://github.com/cavestri/themoviedb-javascript-library/issues).
 
 - [Configuration](https://github.com/cavestri/themoviedb-javascript-library/wiki/Configuration)
 - [Account](https://github.com/cavestri/themoviedb-javascript-library/wiki/Account)
